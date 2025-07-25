@@ -6,8 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BD668E1F2E341C1C00B9C0EF /* NewToDoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD668E1E2E341C1C00B9C0EF /* NewToDoView.swift */; };
+		BD668E232E34201800B9C0EF /* ToDoItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD668E222E34201800B9C0EF /* ToDoItem.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		BD668E102E341A9C00B9C0EF /* ToDoList.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDoList.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD668E1E2E341C1C00B9C0EF /* NewToDoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewToDoView.swift; sourceTree = "<group>"; };
+		BD668E222E34201800B9C0EF /* ToDoItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToDoItem.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +39,8 @@
 		BD668E072E341A9C00B9C0EF = {
 			isa = PBXGroup;
 			children = (
+				BD668E1E2E341C1C00B9C0EF /* NewToDoView.swift */,
+				BD668E222E34201800B9C0EF /* ToDoItem.swift */,
 				BD668E122E341A9C00B9C0EF /* ToDoList */,
 				BD668E112E341A9C00B9C0EF /* Products */,
 			);
@@ -119,6 +128,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BD668E1F2E341C1C00B9C0EF /* NewToDoView.swift in Sources */,
+				BD668E232E34201800B9C0EF /* ToDoItem.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
